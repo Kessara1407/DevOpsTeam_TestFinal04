@@ -1,17 +1,66 @@
 <html>
 <head>
-    <style></style>
+    <style>
+    .maincard{
+    display: flex; /* กำหนดให้เป็น flex container */
+    justify-content: center; /* จัดเนื้อหาแนวนอนให้อยู่กึ่งกลาง */
+}
+    .card {
+    align:center;
+    float: left;
+    background-color: #DAFAFA;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin:0 auto;
+    padding: 15px;
+    text-align: center;
+    width: 500px; /* กำหนดความกว้างของการ์ด */
+    height: auto; /* กำหนดความสูงของการ์ด */
+    transition: transform 0.2s ease-in-out; /* เพิ่ม animation ตอน hover */
+}
+input[type='text']{
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin:6px;
+    padding: 10px;
+    font-size:16;
+    width: 200px; /* กำหนดความกว้างของการ์ด */
+}
+input[type='password']{
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin:6px;
+    padding: 10px;
+    font-size:16;
+    width: 200px; /* กำหนดความกว้างของการ์ด */
+}
+.btn{
+    background-color:#78A3D4;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin:6px;
+    padding: 10px;
+    font-size:16;
+    color:white;
+    width: 200px; /* กำหนดความกว้างของปุ่ม*/
+    height:40px;
+}
+</style>
+
 </head>
 <body>
 <center>
-<div>
-    <div>
+    <br>
+<div class="maincard">
+    <div class="card">
         <h2>สมาชิกLogin เข้าสู่ระบบ</h2>
-        <form method="POST" action="">
+        <form method="POST" action="check_login_user.php">
         Username: <input type="text" name="username"> <br>
         Password: <input type="password" name="password"> <br>
-        <button type="submit" value="บันทึก">บันทึก</button>
-        <button type="reset" value="ยกเลิก">ยกเลิก</button>
+        <button type="submit" class="btn" value="บันทึก">บันทึก</button>
+        <button type="reset" class="btn" value="ยกเลิก">ยกเลิก</button>
         </form>
     </div>
 </div>    
